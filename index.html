@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rutuja Khandagale | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0e0e0f;
+            color: #eee7f5;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: #1b1b3c;
+            border-bottom: 1px solid #6040a0;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: bold;
+            font-size: 23px;
+        }
+
+        .navbar-brand:hover {
+            color: #b199e1;
+        }
+
+        .navbar .nav-link {
+            color: white;
+            margin: 0 5px;
+        }
+
+        .navbar .nav-link:hover {
+            color: #b199e1;
+        }
+
+        .navbar-toggler {
+            border: 1px solid #b199e1;
+        }
+
+        /* BANNER */
+
+        .banner {
+            width: 100%;
+            overflow: hidden;
+            background: #17102f;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* COMMON SECTIONS */
+
+        section:not(.banner) {
+            padding: 65px 0;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        span {
+            color: #a77bff;
+        }
+
+        /* ABOUT */
+
+        .about-section {
+            background: #15152b;
+        }
+
+        .profile-img {
+            width: 230px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #8255db;
+            transition: 0.3s;
+        }
+
+        .profile-img:hover {
+            border-color: #c5a9ff;
+            transform: scale(1.03);
+        }
+
+        .about-text {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.9;
+            color: #d4d4e5;
+            text-align: left;
+        }
+
+        /* EDUCATION */
+
+        .card {
+            background: #161636;
+            padding: 25px;
+            margin: 10px auto;
+            border: 1px solid #6040a0;
+            line-height: 2;
+            border-radius: 15px;
+            color: white;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #b199e1;
+            transform: translateY(-5px);
+        }
+
+        .sgpa {
+            color: #a77bff;
+            font-size: 24px;
+        }
+
+        /* SKILLS */
+
+        .skill {
+            background: #292449;
+            border: 1px solid #6040a0;
+            padding: 12px 22px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #583a9f;
+            transform: translateY(-4px);
+        }
+
+        .note {
+            margin-top: 25px;
+            color: #c5a9ff;
+        }
+
+        /* PROJECTS */
+
+        .project-card {
+            background: #191933;
+            padding: 30px;
+            border: 1px solid #6040a0;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            border-color: #b199e1;
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            color: #b18cff;
+            margin-bottom: 15px;
+        }
+
+        /* CONTACT */
+
+        .contact-section {
+            background: #15152b;
+        }
+
+        .contact-links a {
+            color: #b18cff;
+            text-decoration: none;
+        }
+
+        .contact-links a:hover {
+            color: white;
+        }
+
+        /* BUTTON */
+
+        .custom-btn {
+            background: #7346cd;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .custom-btn:hover {
+            background: #b18cff;
+            color: white;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #15152b;
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #8955ff;
+            line-height: 2;
+        }
+
+        /* TABLET MEDIA QUERY */
+
+        @media (max-width: 992px) {
+
+            .banner img {
+                width: 100%;
+                height: auto;
+            }
+
+            .profile-img {
+                width: 200px;
+                height: 250px;
+            }
+
+        }
+
+        /* MOBILE MEDIA QUERY */
+
+        @media (max-width: 768px) {
+
+            .banner img {
+                width: 100%;
+                height: auto;
+            }
+
+            .profile-img {
+                margin-bottom: 25px;
+            }
+
+            .about-text {
+                text-align: center;
+                padding: 0 15px;
+            }
+
+            section:not(.banner) {
+                padding: 45px 0;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+        }
+
+        /* SMALL MOBILE MEDIA QUERY */
+
+        @media (max-width: 480px) {
+
+            .navbar-brand {
+                font-size: 18px;
+            }
+
+            .banner img {
+                width: 100%;
+                height: auto;
+            }
+
+            .profile-img {
+                width: 180px;
+                height: 230px;
+            }
+
+            section h2 {
+                font-size: 25px;
+            }
+
+            .skill {
+                padding: 10px 16px;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="#home">
+                    Rutuja Khandagale
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#education">Education</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME / BANNER SECTION -->
+
+    <section class="banner" id="home">
+
+        <img src="./images/banner.png"
+            alt="Rutuja Khandagale AI and Data Science Portfolio Banner">
+
+    </section>
+
+
+    <!-- ABOUT SECTION WITH ORIGINAL PHOTO -->
+
+    <section class="about-section" id="about">
+
+        <div class="container">
+
+            <h2>About <span>Me</span></h2>
+
+            <div class="row align-items-center justify-content-center g-4">
+
+                <div class="col-md-4">
+
+                    <img src="./images/rutuja pic.jpeg"
+                        alt="Rutuja Khandagale"
+                        class="profile-img">
+
+                </div>
+
+                <div class="col-md-8">
+
+                    <p class="about-text">
+
+                        I am Rutuja Khandagale, a Second Year
+                        Engineering student pursuing Artificial
+                        Intelligence and Data Science at
+                        Savitribai Phule Pune University (SPPU).
+
+                        I am passionate about technology,
+                        programming and problem-solving.
+
+                        I enjoy learning new technologies and
+                        exploring Artificial Intelligence,
+                        Data Science and Web Development.
+
+                        My goal is to continuously improve my
+                        technical skills and build projects
+                        that solve real-world problems.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section id="education">
+
+        <div class="container">
+
+            <h2>My <span>Education</span></h2>
+
+            <div class="row justify-content-center g-4">
+
+                <div class="col-md-5">
+
+                    <div class="card">
+
+                        <h3>B.E. AI & Data Science</h3>
+
+                        <p>Second Year Engineering</p>
+
+                        <p>
+                            Savitribai Phule Pune University (SPPU)
+                        </p>
+
+                        <h3 class="sgpa">
+                            First Year SGPA: 8.84
+                        </h3>
+
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card">
+
+                        <h3>12th Higher Secondary Education
+                            </h3>
+                        </h3>
+
+                        <p>Maharashtra State Board
+                            percentage: 84.00%</h3>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2>My <span>Skills</span></h2>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Communication</div>
+                <div class="skill">Teamwork</div>
+                <div class="skill">Learning & Adaptability</div>
+            </div>
+            <p class="note">
+                Currently learning Web Development and programming.
+            </p>
+        </div>
+    </section>
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <div class="container">
+            <h2>My <span>Projects</span></h2>
+                        <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="project-card">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            A responsive personal portfolio website
+                            built using HTML, CSS and Bootstrap to
+                            showcase my education, skills, interests
+                            and achievements.
+                                                <p>
+                            <b>Technologies:</b> HTML, CSS, Bootstrap
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2>Contact <span>Me</span></h2>
+            <p>Let's connect and learn together!</p>
+           <div class="contact-links">
+              <a href="mailto:rutujakhandagale777@gmail.com"> email:rutujakhandagale777</a><br>  
+           <a href="tel:7972504636"> phone no.:7972504636 </a><br>
+            <a href="https://maps.app.goo.gl/m9QQnTJBohXUKKnYA"> address: https://maps.app.goo.gl/m9QQnTJBohXUKKnYA</a><br>  
+            <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/rutuja-khandagale-9434b7458/" target="_blank">
+                        My LinkedIn Profile
+                    </a>
+                </p>
+               <p>
+                    GitHub:
+                    <a href="https://github.com/rutuja8007" target="_blank">
+                        My GitHub Profile
+                    </a>
+                </p>
+            </p>             
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Rutuja Khandagale | All Rights Reserved
+        </p>
+    </footer>
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
